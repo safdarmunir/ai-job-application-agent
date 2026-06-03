@@ -1,0 +1,25 @@
+[Your Name]  
+[Your Address]  
+[City, State, ZIP Code]  
+[Email Address] | [Phone Number] | [LinkedIn Profile] | [GitHub Profile]  
+[Date]
+
+[Hiring Manager's Name]  
+[Company Name]  
+[Company Address]  
+[City, State, ZIP Code]
+
+Dear Hiring Manager,
+
+I am excited to apply for the AI Engineer position at [Company Name]. With over seven years of experience in artificial intelligence and machine learning—including specialized expertise in generative AI, LLMs, RAG systems, and LangChain/LangGraph frameworks—I am confident in my ability to contribute meaningfully to your team.
+
+In my current role as an AI/ML Engineer at Destra Technologies Solutions, I have designed and deployed AI-powered applications using FastAPI, Docker, and advanced NLP techniques. Notably, I developed a multi-agent research assistant leveraging LangGraph, a RAG-based customer support agent with conversational memory, and an intelligent document analysis platform for extraction and summarization. These projects reflect both my technical depth and my commitment to building scalable, production-ready AI solutions.
+
+What excites me most about [Company Name] is your focus on cutting-edge AI innovation. I am particularly drawn to the opportunity to work with modern AI frameworks and build intelligent systems that solve real-world challenges. My background aligns closely with the requirements of this role, especially in Python development, retrieval-augmented generation, and containerized deployment.
+
+I bring not only strong technical skills but also a collaborative mindset, clear communication, and a passion for continuous learning. I thrive in dynamic environments where I can leverage my problem-solving abilities to drive impactful results.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how my experience and vision align with your team’s goals. I am available at your convenience for an interview and look forward to contributing to [Company Name]'s continued success in AI engineering.
+
+Sincerely,  
+[Your Name]

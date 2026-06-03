@@ -1,0 +1,85 @@
+**Tailored Resume for AI Engineer Role**
+
+---
+
+### **1. Professional Summary**
+
+Results-driven **AI Engineer** with 7+ years of experience in designing and deploying cutting-edge artificial intelligence solutions, specializing in **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, and **multi-agent AI systems**. Proficient in building scalable, production-ready AI applications using **LangChain**, **LangGraph**, **FastAPI**, and **Docker**. Demonstrated expertise in developing intelligent workflows, conversational AI, and document processing systems that drive automation and enhance user experiences. Strong foundation in both **AI/ML engineering** and **software development**, with a proven ability to bridge research and implementation. Adept at working in agile, cross-functional teams and delivering high-impact AI solutions aligned with business objectives.
+
+---
+
+### **2. Key Skills**
+
+**AI & Machine Learning Frameworks:**  
+LangChain, LangGraph, LLMs, RAG, Hugging Face, OpenAI API, Prompt Engineering, NLP, AI Agents  
+
+**Programming & Development:**  
+Python, FastAPI, REST APIs, Docker, Git/GitHub, Streamlit, Microservices  
+
+**DevOps & Deployment:**  
+Containerization, CI/CD Concepts, Scalable AI Systems  
+
+**Tools & Platforms:**  
+ChromaDB, Tavily, LoRA/QLoRA Fine-tuning  
+
+**Soft Skills:**  
+Problem-Solving, Technical Communication, Collaboration, Adaptability, Attention to Detail  
+
+---
+
+### **3. Experience Highlights**
+
+**Destra Technologies Solutions – AI/ML Engineer**  
+*2024 – 2026*  
+- Engineered **multi-agent AI systems** using **LangChain** and **LangGraph**, including Planner, Researcher, and Writer agents for intelligent automation.  
+- Developed **RAG-based customer support agents** with vector search and conversational memory using **ChromaDB** and **FastAPI**.  
+- Built an **intelligent document analysis platform** for extraction, summarization, and Q&A using **LLMs** and **RAG pipelines**.  
+- Containerized AI applications with **Docker** for scalable deployment and integrated **RESTful APIs** for service interoperability.  
+- Collaborated with cross-functional teams to design and implement **AI-powered solutions** across domains including IoT and embedded systems.
+
+**SS CASE IT – Senior Lab Engineer**  
+*2019 – 2024*  
+- Led technical lab sessions and mentored students in core computing disciplines, enhancing team collaboration and communication.  
+- Coordinated final-year student projects, fostering innovation and real-world problem-solving.  
+- Served as Faculty Advisor for IEEE Robotics Society, promoting technical leadership and teamwork.
+
+---
+
+### **4. Projects to Emphasize**
+
+**Multi-Agent Research Assistant**  
+- Architected and implemented a **LangGraph-powered multi-agent system** with specialized agents for planning, researching, and writing.  
+- Leveraged **Tavily** for web research and integrated **OpenAI API** for intelligent content generation.  
+
+**RAG-Based Customer Support Agent**  
+- Built a **Retrieval-Augmented Generation (RAG)** system with **ChromaDB** for vector storage and **FastAPI** for backend services.  
+- Enabled contextual, memory-aware conversations for improved customer experience.  
+
+**Intelligent Document Intelligence Platform**  
+- Designed a platform for **document parsing, summarization, and Q&A** using **LLMs** and **LangChain**.  
+- Integrated **RAG pipelines** for dynamic information retrieval and response generation.  
+
+---
+
+### **5. Keywords to Include (ATS-Optimized)**
+
+**Primary Keywords:**  
+AI Engineer, Python, LangChain, LangGraph, FastAPI, Docker, RAG, LLMs, REST API, AI Agents, NLP, Conversational AI, Retrieval-Augmented Generation, AI Workflows, Microservices, Containerization, DevOps  
+
+**Secondary Keywords:**  
+Machine Learning, Artificial Intelligence, Prompt Engineering, Vector Databases, ChromaDB, OpenAI API, Hugging Face, Tavily, LoRA, QLoRA, CI/CD, Scalable AI Systems  
+
+---
+
+### **6. ATS Optimization Suggestions**
+
+- **Use Exact Keywords:** Incorporate required keywords like “LangChain,” “LangGraph,” “RAG,” “FastAPI,” and “Docker” in both summary and experience sections.  
+- **Quantify Impact:** Wherever possible, include metrics or outcomes (e.g., “reduced response time by 40%”).  
+- **Standardize Job Titles:** Use terms like “AI Engineer,” “AI/ML Engineer,” or “Generative AI Developer” to align with job postings.  
+- **Avoid Graphics or Columns:** Keep the format clean and ATS-friendly with standard section headings.  
+- **Include Technical Tools in Skills Section:** List all relevant tools and frameworks clearly to pass automated scans.  
+- **Tailor Each Application:** Slightly adjust keyword emphasis based on specific job descriptions (e.g., cloud platforms if mentioned).  
+
+---
+
+This tailored resume is optimized to align with the **AI Engineer** role, highlighting the candidate’s strengths in **modern AI frameworks**, **full-stack development**, and **scalable deployment**, while addressing key requirements for **LangChain/LangGraph**, **RAG**, and **Docker**.
